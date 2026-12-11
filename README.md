@@ -1,80 +1,112 @@
 <div align="center">
-  <img src="banner.svg" alt="Utkarsh Aryan Banner" width="100%" />
-  <br><br>
 
-  **Software Development Intern &bull; B.E. CSE @ NIE Mysuru (GPA: 9.32/10)**  
-  *Building production-ready full-stack applications with Spring Boot, Java, and scalable backend architecture.*
+<img src="https://avatars.githubusercontent.com/u/191561919?u=bed66d26ed6eff9c225347ca3dfec4d8644a5779&v=4" width="140" alt="Rajat Rokade" style="border-radius:50%" />
 
-  <br>
+# Rajat Rokade
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-aryan-b2b661318/)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Utkarsharyan)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/utkarsh08aryan/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:utkarsh08aryan@gmail.com)
+### Backend Developer · Full-Stack · Learning AI/ML
+
+<em>✏️ What you are working on or learning now.</em>
+
+<a href="https://github.com/utkarsharyan"><img src="https://img.shields.io/badge/GitHub-utkarsharyan-181717?style=flat&logo=github" /></a>
+<!-- Add your links: replace YOUR-ID / YOUR-EMAIL -->
+<a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" /></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
+
 </div>
 
 ---
 
-### 👤 Profile Summary
+## 👋 About me
 
-- 🎓 **Education**: B.E. in Computer Science & Engineering at **The National Institute of Engineering, Mysore** (2024–2028) &bull; **GPA: 9.32 / 10.00**
-- 💼 **Experience**: Software Development Intern at **OurContentCafe** (Spring Boot full-stack apps) and **Computer Systems and Services (M)** (production web platform + AI FAQ bot).
-- 🏆 **Hackathons**: **College-Level Winner** at Smart India Hackathon (SIH) for *BharactresQ* &bull; **Top 5 / 120+ Teams** at National FinTech Hackathon for *CrediGraph*.
-- 🧩 **DSA**: **200+ problems solved** across LeetCode, CodeChef, and GeeksforGeeks (LeetCode SQL 50 & 50 Days badges).
+<em>✏️ A sentence about you and what you do.</em>
 
----
+<em>✏️ A sentence about you and what you do.</em>
 
-### 💻 Skills
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Java, Python, JavaScript, SQL, C, HTML5, CSS3 |
-| **Backend & APIs** | Spring Boot, Spring MVC, Spring Data JPA, RESTful Web Services, Microservices, Maven |
-| **Databases** | MySQL, PostgreSQL, MongoDB, JDBC |
-| **Cloud & DevOps** | Git, GitHub, Docker, Postman, Vercel, Render |
-| **Core CS & AI** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, AI/ML Integration, NLP |
+🎯 <em>✏️ A sentence about you and what you do.</em>
 
 ---
 
-### 💼 Work Experience
+## 💼 Experience
 
-#### **OurContentCafe** &mdash; *Software Development Intern*
-`April 2026 – August 2026` &bull; *Java, Spring Boot, MySQL, Agile*
-- Engineered and deployed production-ready full-stack applications for multiple business clients, translating client requirements into scalable technical solutions.
-- Managed end-to-end production deployments and collaborated with cross-functional teams using Agile practices.
+<em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
 
-#### **Computer Systems and Services (M)** &mdash; *Software Development Intern*
-`January 2026 – March 2026` &bull; *HTML5, CSS3, JavaScript, Google Apps Script, Vercel*
-- Built and deployed a production business website with an AI-powered FAQ chatbot to automate customer queries.
-- Optimized on-page SEO and performance with semantic HTML and asset compression to improve discoverability.
-
----
-
-### 🚀 Key Projects
-
-- **[CrediGraph](https://github.com/Utkarsharyan)** *(Python, Scikit-learn, ML, REST APIs)*  
-  Financial risk and credit default prediction using Logistic Regression and Random Forest models with an AI risk chatbot. **Top 5 / 120+ teams** at a National FinTech Hackathon.
-
-- **[FocusOS](https://focus--os.vercel.app/)** *(Spring Boot, Java, MySQL, JWT, REST APIs)* &bull; [GitHub](https://github.com/Utkarsharyan)  
-  Microservices-style productivity SaaS with **50+ backend components**, JWT authentication via Spring Security, transaction-safe schema, and an AI productivity assistant.
-
-- **[Government Budget YoY Tracker](https://github.com/Utkarsharyan)** *(Spring Boot, PostgreSQL, Chart.js, NLP)*  
-  Full-stack financial transparency dashboard analyzing budget shifts year-over-year with an NLP engine parsing large-scale datasets.
-
-- **[Vibify](https://vibify-app.vercel.app/)** *(Spring Boot, Java, Groq AI, REST APIs)* &bull; [GitHub](https://github.com/Utkarsharyan)  
-  AI travel recommendation engine using hybrid APIs (Pixels + Wikipedia) to generate personalized itineraries.
+<em>✏️ Say this in your own words.</em>
+- <em>✏️ Say this in your own words.</em>
+<!-- Add 1–2 specific things you built here -->
 
 ---
 
-### 🏆 Key Achievements
+## 🚀 Featured projects
 
-- 🥇 **Smart India Hackathon (SIH) College Winner**: Built *BharactresQ*, an AI-powered disaster prediction system with ML pipelines.
-- 🥉 **National FinTech Hackathon**: Top 5 out of 120+ competing teams for *CrediGraph*.
-- 🧩 **200+ DSA Problems Solved**: Active problem solver with LeetCode SQL 50 and 50 Days badges.
-- 📈 **700+ GitHub Contributions**: Consistent daily development across open-source and client projects.
+| Project | What it does | Tech |
+|---|---|---|
+| **Scam Shield** · *Build with Gemma 4 hackathon* | Detects UPI/SMS/WhatsApp scams written in **Hindi, Marathi, and Hinglish** | FastAPI, Gemma API, SQLite, Vercel, Render |
+| **IP-SAKTI Sahayak** · *Smart India Hackathon (SIH26045)* | Multilingual, source-cited RAG assistant for Ayurveda IP and regulatory guidance | Python, Streamlit, SentenceTransformers, hybrid search, OCR, LLM API |
+| **AI Recycler Pickup** · *WeMakeDevs AWS hackathon* | Snap a photo of scrap or e-waste, AI classifies it, and a nearby collector gets a pickup request. Built in 12 hours with a team of 4 | Flutter, Supabase (Postgres, Auth, Realtime), Vision AI |
+| **Orbit** · *Linkific* | Company-management backend with RBAC, JWT auth, and analytics | Python, REST APIs, PostgreSQL, JWT |
+
+<!-- Tip: link each project name to its repo, e.g. [**Scam Shield**](https://github.com/utkarsharyan?tab=repositories) -->
+
+---
+
+## 🛠️ Tech stack
+
+**Languages**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6F00?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Frontend & Mobile**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+<em>✏️ The tools you reach for, in a sentence.</em>
+
+---
+
+## 📈 Activity
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=utkarsharyan"><img src="https://www.gitskins.com/api/section/heatmap?username=utkarsharyan&theme=github-dark&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Rajat Rokade contribution activity" /></a>
+</p>
 
 ---
 
 <div align="center">
-  <sub>Open to Software Engineering & Backend Internships &bull; utkarsh08aryan@gmail.com &bull; Mysore, India</sub>
+
+### Let's build something useful together
+
+<em>✏️ What you built and why it matters.</em>
+
 </div>
+
+<p align="center"><sub>utkarsh08aryan · <a href="https://www.gitskins.com/readme-generator?template=community-night-shiff-9auz">night shiff</a> template by <a href="https://www.gitskins.com/creators/Rajat-tech20">@Rajat-tech20</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=utkarsharyan">GitSkins</a></sub></p>
